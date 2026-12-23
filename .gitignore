@@ -2,9 +2,12 @@
 ### FILES & DIRECTORIES ###
 ###########################
 
-# 2023 bdb tracking data
-data/bdb/week*.csv
-data/processed/bdb-tracking-all.parquet
+# Local Big Data Bowl tracking and scouting inputs (plain or compressed)
+/data/bdb/week*.csv
+/data/bdb/week*.csv.gz
+/data/bdb/pffScoutingData.csv
+/data/bdb/pffScoutingData.csv.gz
+/data/processed/bdb-tracking-all.parquet
 
 #########
 ### R ###
@@ -59,7 +62,6 @@ po/*~
 
 # RStudio Connect folder
 rsconnect/
-data/bdb/pffScoutingData.csv 
 
 # AI
 .claude/worktrees/
