@@ -11,9 +11,9 @@ out_file <- file.path(root, "data", "processed", "prss_area_vs_time_median_rate_
 
 tracking <- read_parquet(file.path(root, "data", "processed", "bdb-tracking-all.parquet")) %>%
   filter(!is.na(nflId), !is.na(x), !is.na(y))
-players <- read_csv(file.path(root, "data", "bdb", "players.csv"), show_col_types = FALSE) %>%
+players <- read_csv(file.path(root, "data", "bdb", "players.csv.gz"), show_col_types = FALSE) %>%
   select(nflId, officialPosition)
-pff <- read_csv(file.path(root, "data", "bdb", "pffScoutingData.csv"), show_col_types = FALSE)
+pff <- read_csv(file.path(root, "data", "bdb", "pffScoutingData.csv.gz"), show_col_types = FALSE)
 
 tracking <- tracking %>% left_join(players, by = "nflId")
 

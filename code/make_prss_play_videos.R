@@ -16,8 +16,8 @@ dir.create(out_dir, recursive = TRUE, showWarnings = FALSE)
 dir.create(frames_root, recursive = TRUE, showWarnings = FALSE)
 
 tracking_path <- file.path(root_dir, "data", "processed", "bdb-tracking-all.parquet")
-players_path <- file.path(root_dir, "data", "bdb", "players.csv")
-pff_path <- file.path(root_dir, "data", "bdb", "pffScoutingData.csv")
+players_path <- file.path(root_dir, "data", "bdb", "players.csv.gz")
+pff_path <- file.path(root_dir, "data", "bdb", "pffScoutingData.csv.gz")
 summary_path <- file.path(root_dir, "data", "processed", "all_summary_k5.rds")
 
 tracking <- read_parquet(tracking_path) %>%
@@ -430,7 +430,7 @@ combine_args <- c(
 
 system2("ffmpeg", args = combine_args)
 
-manifest_path <- file.path(out_dir, "video_manifest.csv")
+manifest_path <- file.path(out_dir, "video_manifest.csv.gz")
 write_csv(video_rows, manifest_path)
 
 message("Rendered videos:")

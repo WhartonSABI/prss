@@ -24,9 +24,9 @@ all_summary_k5   <- readRDS("../data/processed/all_summary_k5.rds")
 all_summaries    <- readRDS("../data/processed/all_summaries_all_windows.rds")
 
 # Load supporting CSVs (small, fast to read)
-plays   <- read_csv("../data/bdb/plays.csv",           show_col_types = FALSE)
-players <- read_csv("../data/bdb/players.csv",          show_col_types = FALSE)
-pff     <- read_csv("../data/bdb/pffScoutingData.csv",  show_col_types = FALSE)
+plays   <- read_csv("../data/bdb/plays.csv.gz",           show_col_types = FALSE)
+players <- read_csv("../data/bdb/players.csv.gz",          show_col_types = FALSE)
+pff     <- read_csv("../data/bdb/pffScoutingData.csv.gz",  show_col_types = FALSE)
 ```
 
 ---

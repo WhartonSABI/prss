@@ -17,9 +17,9 @@ Read in data
 ```{r}
 # Load data efficiently
 tracking_data <- read_parquet('../data/processed/bdb-tracking-all.parquet') 
-plays <- read_csv("../data/bdb/plays.csv", show_col_types = FALSE)
-players <- read_csv("../data/bdb/players.csv", show_col_types = FALSE)
-pff <- read_csv("../data/bdb/pffScoutingData.csv", show_col_types = FALSE)
+plays <- read_csv("../data/bdb/plays.csv.gz", show_col_types = FALSE)
+players <- read_csv("../data/bdb/players.csv.gz", show_col_types = FALSE)
+pff <- read_csv("../data/bdb/pffScoutingData.csv.gz", show_col_types = FALSE)
 
 ```
 

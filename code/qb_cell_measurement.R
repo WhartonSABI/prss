@@ -45,13 +45,13 @@ tracking <- read_parquet(
   filter(!is.na(nflId), !is.na(x), !is.na(y))
 
 players <- read_csv(
-  file.path(root, "data", "bdb", "players.csv"),
+  file.path(root, "data", "bdb", "players.csv.gz"),
   show_col_types = FALSE
 ) %>%
   select(nflId, officialPosition)
 
 pff <- read_csv(
-  file.path(root, "data", "bdb", "pffScoutingData.csv"),
+  file.path(root, "data", "bdb", "pffScoutingData.csv.gz"),
   show_col_types = FALSE
 )
 
@@ -439,7 +439,7 @@ summary(area_vs_time$back_cap_used)
 yards_to_meters <- 0.9144
 
 players_full <- read_csv(
-  file.path(root, "data", "bdb", "players.csv"),
+  file.path(root, "data", "bdb", "players.csv.gz"),
   show_col_types = FALSE
 )
 
@@ -454,4 +454,4 @@ qb_max_speed <- tracking %>%
   ) %>%
   arrange(desc(max_speed_m_per_sec))
 
-write_csv(qb_max_speed, file.path(root, "data", "processed", "qb_max_speed.csv"))
+write_csv(qb_max_speed, file.path(root, "data", "processed", "qb_max_speed.csv.gz"))

@@ -19,9 +19,9 @@ library(zoo)
 ```{r load-data, message=FALSE}
 tracking_data <- read_parquet("../data/processed/bdb-tracking-all.parquet")
 
-players <- read_csv("../data/bdb/players.csv", show_col_types = FALSE)
-games   <- read_csv("../data/bdb/games.csv",   show_col_types = FALSE)
-pff     <- read_csv("../data/bdb/pffScoutingData.csv", show_col_types = FALSE)
+players <- read_csv("../data/bdb/players.csv.gz", show_col_types = FALSE)
+games   <- read_csv("../data/bdb/games.csv.gz",   show_col_types = FALSE)
+pff     <- read_csv("../data/bdb/pffScoutingData.csv.gz", show_col_types = FALSE)
 
 tracking_data <- left_join(tracking_data,
                            games %>% select(gameId, week),

@@ -67,7 +67,7 @@ play_meta <- tracking %>%
 
 # Get QB display name for each play
 qb_names <- read_csv(
-  file.path(root_dir, "data", "bdb", "players.csv"),
+  file.path(root_dir, "data", "bdb", "players.csv.gz"),
   show_col_types = FALSE
 ) %>%
   filter(officialPosition == "QB") %>%
@@ -341,7 +341,7 @@ system2("ffmpeg", args = c(
   combined_video
 ))
 
-write_csv(video_rows, file.path(out_dir, "video_manifest.csv"))
+write_csv(video_rows, file.path(out_dir, "video_manifest.csv.gz"))
 
 message("Done. Combined reel: ", combined_video)
 print(video_rows)

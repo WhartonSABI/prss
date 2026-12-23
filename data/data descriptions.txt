@@ -1,13 +1,13 @@
 File descriptions
-Game data: The games.csv contains the teams playing in each game. The key variable is gameId.
+Game data: The games.csv.gz contains the teams playing in each game. The key variable is gameId.
 
-Play data: The plays.csv file contains play-level information from each game. The key variables are gameId and playId.
+Play data: The plays.csv.gz file contains play-level information from each game. The key variables are gameId and playId.
 
-Player data: The players.csv file contains player-level information from players that participated in any of the tracking data files. The key variable is nflId.
+Player data: The players.csv.gz file contains player-level information from players that participated in any of the tracking data files. The key variable is nflId.
 
-PFF Scouting data: The pffScoutingData.csv file contains player-level scouting information for each game and play. The key variables are gameId, playId, and nflId.
+PFF Scouting data: The pffScoutingData.csv.gz file contains player-level scouting information for each game and play. The key variables are gameId, playId, and nflId.
 
-Tracking data: Files week[week].csv contain player tracking data from season [week]. The key variables are gameId, playId, and nflId.
+Tracking data: Files week[week].csv.gz contain player tracking data from season [week]. The key variables are gameId, playId, and nflId.
 
 Game data
 gameId: Game identifier, unique (numeric)
@@ -103,7 +103,7 @@ SW: Switch Block - A blocker who passes off (or attempts to pass off) a defender
 UP: Pull Pass Protection - A blocker pulling in pass protection from an inline alignment to block a defender in pass protection
 pff_backFieldBlock:If player is a blocking offensive player, indicator for whether block occured in offensive backfield.
 Tracking data
-Files week[week].csv contains player tracking data from week [week].
+Files week[week].csv.gz contains player tracking data from week [week].
 
 gameId: Game identifier, unique (numeric)
 playId: Play identifier, not unique across games (numeric)
